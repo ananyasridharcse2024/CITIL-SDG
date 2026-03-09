@@ -241,7 +241,7 @@ def telemetry(payload: schemas.TelemetryPayload, background_tasks: BackgroundTas
                 severity="critical" if r.rssi < -85 or (r.connected_users and r.connected_users > 50) else "warning",
                 timestamp=payload.timestamp
             )
-            db.add(alert)
+            db.add(alert)   
             
     db.commit()
     

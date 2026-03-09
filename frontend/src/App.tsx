@@ -28,7 +28,7 @@ function App() {
           </div>
           <div>
             <h1 className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-emerald-400">
-              WiFi Planner AI
+              Smart Fidelity
             </h1>
             <p className="text-xs text-slate-400">Infrastructure Monitoring System</p>
           </div>
