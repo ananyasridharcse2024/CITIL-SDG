@@ -10,8 +10,8 @@
 
 Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, -1);
 
-const char *ssid = "Safira";
-const char *password = "11111111";
+const char *ssid = "WIFI_NAME";
+const char *password = "PASSWORD";
 
 String serverName = "http://10.28.167.193:8000/api/telemetry";
 
